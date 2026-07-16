@@ -1,0 +1,21 @@
+PROJECT TITLE:
+Taskify – Smart Task Management Dashboard
+
+DELIVERABLE LINKS:
+1. GitHub repository link
+2. Vercel / Netlify / CodeSandbox live link
+
+PROMPTS USED:
+1. Create a responsive React task-management dashboard using functional components and React hooks.
+2. Add functionality to create, edit, delete and mark tasks as completed.
+3. Add search, filters, sorting, categories, priorities and due dates.
+4. Store task data in browser localStorage.
+5. Use a professional white and light-purple responsive UI theme.
+6. Add dashboard, tasks, projects, calendar, reports, categories, priorities, team, settings and help screens.
+7. Review and improve validation, accessibility and mobile responsiveness.
+
+HOW AI HELPED:
+AI helped me generate the initial React component structure, reusable components, CRUD logic, localStorage persistence, search and filtering functionality, and responsive CSS. It also helped me debug errors and improve code readability.
+
+MANUAL CHANGES:
+I manually customized colors, spacing, typography, dashboard widgets, sidebar navigation and responsive layouts. I changed sample data, added validation, improved accessibility, renamed variables and tested all task-management actions.
